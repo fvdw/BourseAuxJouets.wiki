@@ -5,3 +5,9 @@ Avant une bourse, il faut préparer le logiciel. Les valeurs qu'il faut renseign
 *Texte imprimé au bas du reçu déposant
 
 En outre vous devrez créer chacune des personnes autorisées à utiliser le logiciel, en allant dan la rubrique gestion des participants.
+
+Depuis la page d'accueil, cliquez sur "Gestion", depuis la page de gestion cliquez sur "Réinitialisation de la Bourse", confirmez, et vous accédez à la configuration de votre bourse aux jouets.
+ 
+Il est nécessaire de fixer le nombre de caisses qui seront ouvertes lors de la vente.
+
+Les informations "nom de l'association" apparaîtront sur les bons de dépôts et factures (éventuelles).
