@@ -1,5 +1,7 @@
 Pour installer le logiciel :
 ==Prérequis==
+ MySQL version > ???
+ PHP version 5.2
 ==Installation== 
 #- Dézippez l'archive dans le répertoire de votre site (sous XAMPP c'est 'htdocs', sous winamp c'est 'www', ...)
 #- Créez une base de données (vide) "bourse" -par exemple- sur votre serveur mysql : 
