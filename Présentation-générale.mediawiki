@@ -6,4 +6,7 @@ Pour réaliser une bourse il faudra :
 #Vendre les articles
 #Effectuer les opérations de clôture
 
-Une bourse fait intervenir des participants
+Une bourse fait intervenir des participants et des déposants, mais seuls les participants utilisent le logiciel.
+
+D'un point de vue technique, la solution fontionne en mode web, c'est à dire qu'elle est prévue pour être utilisée depuis un navigateur ( de ce fait elle peut utilisée depuis un PC sous windows, un Mac ou une station Linux).
+Les données sont gérées dans une base MySQL sur un serveur.
