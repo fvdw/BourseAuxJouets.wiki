@@ -1,7 +1,7 @@
 Le logiciel présenté est destiné à la gestion d'une bourse. Il a été défini et réalisé pour gérer plus précisément des bourses aux jouets. Il n'y a probablement pas de limitation pour l'utiliser pour des bourses aux skis, aux vélos et à toutes sortes d'autres choses mais il n'a pas été testé dans ces autres contextes.
 ==Les étapes==
 Pour réaliser une bourse il faudra :
-#Installer les moyens matériels et logiciels
+#[[Plate-forme|Installer les moyens matériels et logiciels]]
 #Initialiser la bourse
 #Recueillir les dépots
 #Vendre les articles
