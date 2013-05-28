@@ -19,7 +19,7 @@ D'un point de vue technique, la solution fontionne en mode web, c'est à dire qu
 
 Les données sont gérées dans une base MySQL sur un serveur.
 
-Il faut donc avoir accès à un serveur Web, il peut être installé localement le temps de la bourse ou être hébergé à l'extérieur. Ce point sera discuté plus en détail dans la page suivante : [[Plateforme matérielle]]
+Il faut donc avoir accès à un serveur Web, il peut être installé localement le temps de la bourse ou être hébergé à l'extérieur. Ce point sera discuté plus en détail dans la page suivante : [[Plate-forme|Plateforme matérielle]]
 ==Les concepts sous-jacents==
 Les acteurs impliqués sont :
 [[image:Image1]]
