@@ -1,4 +1,5 @@
 ====
+![Ecran principal après la connexion.](http://francois.bernigaud.free.fr/baj_mars2013/Images/OuvrirCaisse.png)
 Le logiciel présenté est destiné à la gestion d'une bourse.
 
 Il a été défini et réalisé pour gérer plus précisément des bourses aux jouets. 
