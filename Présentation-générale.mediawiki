@@ -11,3 +11,4 @@ Une bourse fait intervenir des participants et des déposants, mais seuls les pa
 D'un point de vue technique, la solution fontionne en mode web, c'est à dire qu'elle est prévue pour être utilisée depuis un navigateur ( de ce fait elle peut utilisée depuis un PC sous windows, un Mac ou une station Linux).
 Les données sont gérées dans une base MySQL sur un serveur.
 Il faut donc avoir accès à un serveur Web, il peut être installé localement le temps de la bourse ou être hébergé à l'extérieur. Ce point sera discuté plus en détail dans la page suivante : [[Plateforme matérielle]]
+La phase de préparation de la bourse consiste essentiellement à déclarer les participants, initialiser les fonds de caisse et saisir quelques paramètres notamment le taux du prélèvement appliqué aux articles.
