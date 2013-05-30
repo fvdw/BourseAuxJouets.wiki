@@ -1,11 +1,10 @@
 ====
+Picture in Markdown language, this works
 ![Ecran principal après la connexion.](http://francois.bernigaud.free.fr/baj_mars2013/Images/OuvrirCaisse.png)
+Full syntax in Mediawiki :
+ [[File:filename.extension|options|caption]]
 
-[[image:http://francois.bernigaud.free.fr/baj_mars2013/Images/OuvrirCaisse.png]]
-
-[[Fichier:Nom du fichier|thumb|alt=Texte alternatif pour l'image|Légende de l'image]]
-
-[[Fichier:http://francois.bernigaud.free.fr/baj_mars2013/Images/OuvrirCaisse.png]|thumb|alt=Texte alternatif pour l'image|Légende de l'image]]
+[[File:http://francois.bernigaud.free.fr/baj_mars2013/Images/OuvrirCaisse.png]|thumb|alt=Texte alternatif pour l'image|Légende de l'image]]
 
 Le logiciel présenté est destiné à la gestion d'une bourse.
 
