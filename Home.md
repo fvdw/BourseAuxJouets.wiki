@@ -1,4 +1,5 @@
 Welcome to the BourseAuxJouets wiki!
-#[[Présentation générale]]
+##[[Présentation générale]]
 ##[[Installation]]
 ##[[Configuration]]
+##[[Utilisation]]
