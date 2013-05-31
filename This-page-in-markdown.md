@@ -9,11 +9,11 @@ Il a été défini et réalisé pour gérer plus précisément des bourses aux j
 Il n'y a probablement pas de limitation pour l'utiliser pour des bourses aux skis, aux vélos et à toutes sortes d'autres choses mais il n'a pas été testé dans ces autres contextes.
 ## Les étapes
 Pour réaliser une bourse il faut :
-1. #[[Plate-forme|Installer les moyens matériels et logiciels]]
- 2. #Initialiser la bourse
- 3. #Recueillir les dépots
-4. #Vendre les articles
-5. #Effectuer les opérations de clôture
+ 1.  [[Plate-forme|Installer les moyens matériels et logiciels]]
+ 1.  Initialiser la bourse
+ 1.  Recueillir les dépots
+ 1.  Vendre les articles
+ 1.  Effectuer les opérations de clôture
 
 Une bourse fait intervenir des participants et des déposants, mais seuls les participants utilisent le logiciel.
 
