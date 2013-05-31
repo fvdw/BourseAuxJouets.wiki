@@ -30,7 +30,9 @@ Les données sont gérées dans une base MySQL sur un serveur.
 Il faut donc avoir accès à un serveur Web, il peut être installé localement le temps de la bourse ou être hébergé à l'extérieur.
 Ce point est discuté plus en détail dans la page suivante : [Plate-forme matérielle](Plate-forme)
 ##Les concepts sous-jacents
-Les acteurs impliqués sont :
+Les acteurs impliqués sont les déposants, les participants et les acheteurs.
+
+Voici quelques règles de gestion importantes :
  * Un déposant est identifié par son nom et son téléphone, toutes les aurtes informations sont facultatives.
  * Un article est identifié par un numéro de dépot et un numéro d'article.
  * Les acheteurs ne sont pas identifiés dans l'application, sauf s'ils demandent une facture.
