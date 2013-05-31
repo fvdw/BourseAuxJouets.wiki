@@ -3,11 +3,6 @@
 Picture in Markdown language, this works
 ![Ecran principal après la connexion.](http://francois.bernigaud.free.fr/baj_mars2013/Images/OuvrirCaisse.png)
 
-Full syntax in Mediawiki :
- [[File:filename.extension|options|caption]]
-
-[[File:http://francois.bernigaud.free.fr/baj_mars2013/Images/OuvrirCaisse.png]|thumb|alt=Texte alternatif pour l'image|Légende de l'image]]
-
 Le logiciel présenté est destiné à la gestion d'une bourse.
 
 Il a été défini et réalisé pour gérer plus précisément des bourses aux jouets. 
