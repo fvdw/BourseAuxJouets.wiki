@@ -22,7 +22,7 @@ La phase de préparation de la bourse consiste essentiellement à déclarer les 
 Vient ensuite la phase des dépots, puis la vente puis la restitution et enfin la clôture.
 
 Les fonctions sont présentées plus en détails dans les pages de ce wiki, voici quelques caractéristiques du logiciel, importante à connaitre par une association qui veut estimer si le logiciel répondrait à ses besoins pour organiser une bourse.
-##La solution technique==
+##La solution technique
 D'un point de vue technique, la solution fontionne en mode web, c'est à dire qu'elle est prévue pour être utilisée depuis un navigateur ( de ce fait elle peut utilisée depuis un PC sous windows, un Mac ou une station Linux).
 
 Les données sont gérées dans une base MySQL sur un serveur.
