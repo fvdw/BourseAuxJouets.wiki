@@ -27,13 +27,14 @@ D'un point de vue technique, la solution fontionne en mode web, c'est à dire qu
 
 Les données sont gérées dans une base MySQL sur un serveur.
 
-Il faut donc avoir accès à un serveur Web, il peut être installé localement le temps de la bourse ou être hébergé à l'extérieur. Ce point sera discuté plus en détail dans la page suivante : [[Plate-forme|Plateforme matérielle]]
+Il faut donc avoir accès à un serveur Web, il peut être installé localement le temps de la bourse ou être hébergé à l'extérieur.
+Ce point est discuté plus en détail dans la page suivante : [Plate-forme matérielle](Plate-forme)
 ##Les concepts sous-jacents
 Les acteurs impliqués sont :
- Un déposant est identifié par son nom et son téléphone, toutes les aurtes informations sont facultatives.
- Un article est identifié par un numéro de dépot et un numéro d'article.
- Les acheteurs ne sont pas identifiés dans l'application, sauf s'ils demandent une facture.
- La restitution indique le montant du au déposant et le nombre d'article non vendu à récupérer.
+ * Un déposant est identifié par son nom et son téléphone, toutes les aurtes informations sont facultatives.
+ * Un article est identifié par un numéro de dépot et un numéro d'article.
+ * Les acheteurs ne sont pas identifiés dans l'application, sauf s'ils demandent une facture.
+ * La restitution indique le montant du au déposant et le nombre d'article non vendu à récupérer.
 
 ##Comment est géré le logiciel
 Le logiciel initialement développé par François Van de Weerdt sous licence GPL pour la ludothèque d'Heillecourt a été versé dans un projet de logiciel sur le serveur GitHub.
