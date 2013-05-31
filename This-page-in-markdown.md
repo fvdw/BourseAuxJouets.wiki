@@ -1,6 +1,5 @@
 ====
 
-Picture in Markdown language, this works
 ![Ecran principal après la connexion.](http://francois.bernigaud.free.fr/baj_mars2013/Images/OuvrirCaisse.png)
 
 Le logiciel présenté est destiné à la gestion d'une bourse.
