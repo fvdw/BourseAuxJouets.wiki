@@ -25,3 +25,5 @@ En cliquant sur « Fin de la vente » la vente est effectivement enregistrée.
 La zone inférieure confirme maintenant que la vente est enregistrée.
 Vous pouvez initier une « Nouvelle vente » en retournant à  une nouvelle saisie des articles, ou générer une facture.
 ![Vente](http://francois.bernigaud.free.fr/baj_mars2013/doc/Images/ACK_Paiement.png)
+***
+[Retour](Utilisation)
