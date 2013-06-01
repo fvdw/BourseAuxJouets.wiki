@@ -15,5 +15,7 @@ Renouvelez l'opération pour chaque article.
 ![Saisie de l'article](http://francois.bernigaud.free.fr/baj_mars2013/doc/Images/Article2.png)
 
 ### 3. Terminer le dépôt
-Quand tous les articles ont été saisis, cliquez sur « Clôture du dépôt ». Le navigateur vous propose d'imprimer la page : Imprimez le bon de dépôt. Il est imprimé en deux exemplaires : un pour le déposant et l'autre à conserver après que le déposant ai signé ce dernier.
+Quand tous les articles ont été saisis, cliquez sur « Clôture du dépôt ».
+
+Le navigateur vous propose d'imprimer la page : Imprimez le bon de dépôt. Il est imprimé en deux exemplaires : un pour le déposant et l'autre à conserver après que le déposant ai signé ce dernier.
 ![Fin du dépôt](http://francois.bernigaud.free.fr/baj_mars2013/doc/Images/DepotCloture.png)
