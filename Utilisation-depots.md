@@ -7,8 +7,8 @@ Saisir les informations du déposant, au minimum son **nom **et son **numéro de
 ### 2. Saisie des articles
 Renseigner la description et le prix de vente, valider en cliquant sur OK.
 
-![Saisie de l'article](http://francois.bernigaud.free.fr/baj_mars2013/doc/ImagesArticle1.png)
-![Saisie de l'article](http://francois.bernigaud.free.fr/baj_mars2013/doc/ImagesArticle1.png)
+![Saisie de l'article](http://francois.bernigaud.free.fr/baj_mars2013/doc/Images/Article1.png)
+![Saisie de l'article](http://francois.bernigaud.free.fr/baj_mars2013/doc/Images/Article2.png)
 
 ### 3. Terminer le dépôt
 ![Fin du dépôt](http://francois.bernigaud.free.fr/baj_mars2013/doc/Images/DepotCloture.png)
