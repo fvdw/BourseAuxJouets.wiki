@@ -6,9 +6,9 @@ Pour installer le logiciel :
 ###Installation
 * Dézippez l'archive dans le répertoire de votre site (sous XAMPP c'est 'htdocs', sous winamp c'est 'www', ...)
 * Créez une base de données (vide) "bourse" -par exemple- sur votre serveur mysql : 
-* Sous le répertoire "install", vous trouverez les fichiers struct_baj.sql et init.sql, exécutez les scripts (struct_baj.sql puis init.sql) sur votre base de données.
+* Sous le répertoire "install", vous trouverez les fichiers struct_baj.sql et init.sql, exécutez les  2 scripts suivant dans l'ordre **struct_baj.sql** puis **init.sql** sur votre base de données.
 * Ouvrez le fichier inc/settings.php : Ajustez les paramètres de votre base de données.
-* Lancez l'application depuis votre navigateur (FireFox de préférence), le nom de connexion est "admin" et son mot de passe est "baj".
+* Lancez l'application depuis votre navigateur (FireFox de préférence), le nom de connexion est "_admin_" et son mot de passe est "_baj_".
 
 Passez ensuite à l'étape de configuration :
 
