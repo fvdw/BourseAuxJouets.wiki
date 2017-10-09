@@ -39,6 +39,6 @@ Voici quelques règles de gestion importantes :
  * La restitution indique le montant du au déposant et le nombre d'article non vendu à récupérer.
 
 ##Comment est géré le logiciel
-Le logiciel initialement développé par François Van de Weerdt sous licence GPL pour l'association de parents de l'école Vitor Hugo à Heillecourt (54) a été versé dans un projet de logiciel sur le serveur GitHub.
+Le logiciel initialement développé par François Van de Weerdt sous licence GPL pour l'association de parents de l'école Victor Hugo à Heillecourt (54) a été versé dans un projet de logiciel sur le serveur GitHub.
 
 Cette organisation permet à tous ceux qui le souhaitent de contribuer à la vie de la solution. Les contributions peuvent être de toutes sortes : Demandes d'évolutions, rédaction de la documentation, développement de modules complémentaires, ...
